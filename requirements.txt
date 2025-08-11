@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-community
+langgraph
+openai
+chromadb
+pypdf
+python-dotenv
+# Uncomment the next line if you want to use FAISS as the vector store
+# faiss-cpu 
+google-generativeai 
